@@ -1,0 +1,44 @@
+{
+  "name": "oxlint-no-stale-effect-state-update",
+  "version": "0.1.0",
+  "description": "Oxlint plugin preventing async callbacks in React effects from updating state without abort or ownership guards.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brendan Irvine-Broque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irvinebroque/oxlint-no-stale-effect-state-update.git"
+  },
+  "homepage": "https://github.com/irvinebroque/oxlint-no-stale-effect-state-update#readme",
+  "bugs": {
+    "url": "https://github.com/irvinebroque/oxlint-no-stale-effect-state-update/issues"
+  },
+  "exports": "./src/index.mjs",
+  "main": "./src/index.mjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "oxlint",
+    "oxlint-plugin",
+    "oxc",
+    "linter",
+    "react",
+    "useEffect",
+    "race-condition",
+    "async",
+    "abort-controller",
+    "state"
+  ],
+  "peerDependencies": {
+    "oxlint": ">=1.0.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.97.0"
+  }
+}
